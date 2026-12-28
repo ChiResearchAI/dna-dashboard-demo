@@ -1,0 +1,19 @@
+# eDNA dashboard: working example
+
+A small working example by ChiResearch Technologies, LLC. It shows how non-technical staff could upload environmental DNA results from Excel, have mistakes caught in plain language, and see the results on a map and in charts.
+
+**Open it:** https://chiresearchai.github.io/gayhead-aquinnah/
+
+## What it is, and is not
+
+- It is a working example, not a finished or deployed system. It has no sign-in and no scheduled backup.
+- It is not a website of, and is not endorsed by, any Tribe or agency. It holds no Tribal data.
+- Changes stay in your own browser. Nothing you upload is sent anywhere.
+
+## Data
+
+U.S. Geological Survey, eDNA observations of marine fish, coastal New Jersey, 2019. Published through the Ocean Biodiversity Information System, dataset `fe2ed263-2b21-47d7-a79f-f9b911132398`, released under CC0. The source has no percent-match values, and the page says "not in source" where one would appear.
+
+## Source
+
+The page is one file, `index.html`. The code that builds it is in `source/`, and the upload checks are in `source/src/checks.js`. The tests break a correct file in 40 ways and confirm that each one is stopped.

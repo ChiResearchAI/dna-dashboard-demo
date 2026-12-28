@@ -1,0 +1,3 @@
+const fs=require('fs'),r=f=>fs.readFileSync(f,'utf8'),sc=t=>'<script>'+t.replace(/<\/script/gi,'<\\/script')+'</script>';
+const js=[r('node_modules/d3/dist/d3.min.js'),r('node_modules/exceljs/dist/exceljs.min.js'),'window.DATA='+r('src/data.json')+';window.COAST='+r('src/coast.json'),r('src/checks.js'),r('src/files.js'),r('src/store.js'),r('src/stats.js'),r('src/app.js')].map(sc).join('\n');
+fs.mkdirSync('dist',{recursive:true});fs.writeFileSync('dist/index.html',r('src/page.html').replace('/*CSS*/',()=>r('src/style.css')).replace('/*JS*/',()=>js));console.log(fs.statSync('dist/index.html').size);

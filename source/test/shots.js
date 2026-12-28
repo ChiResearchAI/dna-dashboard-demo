@@ -1,0 +1,3 @@
+const {chromium}=require('playwright-core');(async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox']});const p=await b.newPage({viewport:{width:1280,height:900}});p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>m.type()==='error'&&console.log('CON',m.text()));
+const u='file:///tmp/build/dist/index.html';for(const k of ['home','add','map','charts','records','history','manage']){await p.goto(u+'#'+k);await p.waitForTimeout(300);await p.screenshot({path:`/tmp/build/s-${k}.png`,fullPage:k==='map'||k==='charts'})}
+await b.close()})()
