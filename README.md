@@ -17,3 +17,5 @@ U.S. Geological Survey, eDNA observations of marine fish, coastal New Jersey, 20
 ## Source
 
 The page is one file, `index.html`. The code that builds it is in `source/`, and the upload checks are in `source/src/checks.js`. The tests break a correct file in 40 ways and confirm that each one is stopped.
+
+The four measures on the Charts page were compared with [vegan](https://cran.r-project.org/package=vegan), an independent R package for community ecology, for all 4 trips and 34 sites. All 152 values matched. To repeat it, run `node test/export-measures.js m.json` and then `Rscript test/check-measures.R m.json` in `source/`.
