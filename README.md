@@ -2,7 +2,7 @@
 
 A small working example by ChiResearch Technologies, LLC. It shows how non-technical staff could upload environmental DNA results from Excel, have mistakes caught in plain language, and see the results on a map and in charts.
 
-**Open it:** https://chiresearchai.github.io/gayhead-aquinnah/
+**Open it:** https://chiresearchai.github.io/dna-dashboard-demo/
 
 ## What it is, and is not
 
