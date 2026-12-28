@@ -10,7 +10,7 @@ const files={'A PDF':'results.pdf','A Word document':'results.docx','The old Exc
 const page=(name,title,body)=>fs.writeFileSync(`${out}/${name}.html`,`<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>${title} - eDNA dashboard example</title><style>${css}</style></head>
 <body><a class="skip" href="#top">Skip to the page</a><header><b>eDNA dashboard example</b></header>
-<nav aria-label="Pages">${[['index','Open the dashboard'],['try','Test it yourself'],['guide','Sample guide'],['scorecard','Scorecard'],['results','Our results']].map(([k,t])=>`<a href="${k}.html"${k===name?' aria-current="page"':''}>${t}</a>`).join('')}</nav>
+<nav aria-label="Pages">${[['index','Open the dashboard'],['try','Test it yourself'],['harbor','Second example'],['guide','Sample guide'],['scorecard','Scorecard'],['results','Our results']].map(([k,t])=>`<a href="${k}.html"${k===name?' aria-current="page"':''}>${t}</a>`).join('')}</nav>
 <main id="top" tabindex="-1">${body}<p class="small">ChiResearch Technologies, LLC. This is our own working example on public data. It is not a website of, or endorsed by, any Tribe or agency, and it holds no Tribal data.</p></main></body></html>
 `);
 (async()=>{

@@ -6,6 +6,8 @@ A small working example by ChiResearch Technologies, LLC. It shows how non-techn
 
 **Test it yourself:** https://chiresearchai.github.io/dna-dashboard-demo/try.html has a correct file, 40 broken files, a sample backup, a short guide and a scorecard.
 
+**Second example:** https://chiresearchai.github.io/dna-dashboard-demo/harbor.html reads another laboratory's file, from Boston Harbor, Massachusetts.
+
 ## What it is, and is not
 
 - It is a working example, not a finished or deployed system. It has no sign-in and no scheduled backup.
@@ -15,6 +17,8 @@ A small working example by ChiResearch Technologies, LLC. It shows how non-techn
 ## Data
 
 U.S. Geological Survey, eDNA observations of marine fish, coastal New Jersey, 2019. Published through the Ocean Biodiversity Information System, dataset `fe2ed263-2b21-47d7-a79f-f9b911132398`, released under CC0. The source has no percent-match values, and the page says "not in source" where one would appear.
+
+The second example uses the U.S. Geological Survey data release for the Boston Harbor Islands, 2023, https://doi.org/10.5066/P1TNRR6Z, also CC0. The file is in `source/harbor/`, and `node harbor.js <folder>` builds the page from it.
 
 ## Source
 
